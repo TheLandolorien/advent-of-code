@@ -76,7 +76,7 @@ Running `pytest` with no arguments will:
 The [conftest.py](./tests/conftest.py) for the `aoc` package contains some helpful pytest fixtures:
 
 - `mock_puzzle_inputs`: Automatically loads the correct example puzzle inputs based on the context of the test being run.
-    - NOTE: You can save multiple sample inputs as long as they start with `test_day_##` and have a `.txt` extension (e.g., `test_day_1c.txt`)
+    - NOTE: You can save multiple sample inputs as long as they start with `test_day_##` and have a `.txt` extension (e.g., `test_day_01c.txt`)
 - `puzzle_module`: Automatically imports the module under test based on the context of the test being run (and allows us to have a numeric directory name when importing 😉).
 - `project_directory`: Returns the project root directory to help with path building.
 
