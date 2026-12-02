@@ -13,8 +13,9 @@ SRC_PATH, PACKAGE_NAME = os.path.split(os.path.dirname(__file__))
 
 def _build_puzzle_metadata(year: int, day: int) -> PuzzleMetadata:
     page = _parse_puzzle_page(year=year, day=day)
+    puzzle_title = page.puzzle_title.split(": ")[1].split("-")[0].strip()
     return PuzzleMetadata(
-        title=page.puzzle_title,
+        title=puzzle_title,
         year=year,
         day=day,
         formatted_day=str(day).zfill(2),
