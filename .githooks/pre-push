@@ -1,6 +1,6 @@
 #!/bin/sh
 
-test_results=$(pytest tests/integration)
+test_results=$(poetry run pytest tests/integration)
 if [[ "$?" == "0" ]]; then
 	echo "✅ Integration Tests"
 else
