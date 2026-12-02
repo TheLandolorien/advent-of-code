@@ -1,8 +1,8 @@
 import pytest
 
 
-def test_parse_puzzle(puzzle_module, mock_puzzle_inputs):
-    left_list, right_list = puzzle_module.parse_puzzle(input=mock_puzzle_inputs[0])
+def test_parse_puzzle_input(puzzle_module, mock_puzzle_inputs):
+    left_list, right_list = puzzle_module.parse_puzzle_input(combined_lists=mock_puzzle_inputs[0])
 
     assert left_list == [3, 4, 2, 1, 3, 3], "should extract left list"
     assert right_list == [4, 3, 5, 3, 9, 3], "should extract right list"
