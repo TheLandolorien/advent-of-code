@@ -5,7 +5,6 @@ from selenium.webdriver import Firefox
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions
 
-
 AOC_URL = "https://adventofcode.com"
 CALLBACK_URL = f"{AOC_URL}/auth/github/callback"
 CLIENT_ID = "b0b9e4e723fdb8841400"  # Be sure to pull the latest client ID

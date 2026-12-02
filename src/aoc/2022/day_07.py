@@ -3,7 +3,6 @@ import typing
 from aoc.object_types import Solution
 from aoc.object_types import FileSystemNode
 
-
 TOTAL_DISK_SPACE_AVAILABLE = 70000000
 NEEDED_UNUSED_DISK_SPACE = 30000000
 

@@ -6,7 +6,6 @@ import typing
 from importlib import util as import_utils
 from types import ModuleType
 
-
 PACKAGE_DIRECTORY, NAMESPACE = os.path.split(os.path.dirname(__file__))
 SRC_DIRECTORY, PACKAGE_NAME = os.path.split(PACKAGE_DIRECTORY)
 CONFIG_FILE_PATH = os.path.join(os.path.dirname(SRC_DIRECTORY), ".env")
