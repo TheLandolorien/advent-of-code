@@ -1,7 +1,7 @@
 """Day 1: Dusty Shed solution for Advent of Code 2026.
 
-This module provides functions to solve the Dusty Shed puzzle, which involves
-analyzing identifier occurrences and finding extreme values based on frequency.
+Solves the Dusty Shed puzzle, which involves analyzing identifier
+occurrences and finding extreme values based on frequency.
 
 Source: https://adventofcode.com/2026/day/1
 """
