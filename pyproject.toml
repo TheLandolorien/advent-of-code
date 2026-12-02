@@ -43,6 +43,9 @@ markers = [
     "date_arg",
 ]
 
+[tool.pylint.main]
+ignore-paths = ["tests/*/*"]
+
 [tool.poetry.scripts]
 aoc = "aoc.cli:run"
 
