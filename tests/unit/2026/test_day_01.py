@@ -1,7 +1,7 @@
 import pytest
 
 
-@pytest.mark.parametrize("example_number,example_solutions", [(1, (186276, None))])
+@pytest.mark.parametrize("example_number,example_solutions", [(1, (186276, 193050))])
 def test_solve_calculates_puzzle_answers(
     example_number,
     example_solutions,
